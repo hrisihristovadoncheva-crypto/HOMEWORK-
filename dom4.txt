@@ -5,7 +5,7 @@ static void Main(string[] args)
 
     foreach(string username in usernames)
     {
-        if (username.Length >= 3 && username.Length <= 16 && char.IsLetter(username[0]) && !username.Contains(" ") && username != "Alex12")
+        if (username.Length >= 3 && username.Length <= 16 && char.IsLetter(username[0]) && !username.Contains(" "))
         {
             Console.WriteLine(username);
         }
